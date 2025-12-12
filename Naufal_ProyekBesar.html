@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naufal Daffa</title>
+    <style>
+        *,
+        html {
+            padding: 0;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        nav {
+            background-color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        nav img {
+            border-radius: 50px;
+        }
+
+        nav h2 {
+            margin-right: 55%;
+        }
+
+        nav span {
+            color: #444;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav li a {
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+            margin-right: 40px;
+        }
+
+        nav li a:hover {
+            color: rgb(107, 107, 107);
+            border-bottom: 2px solid rgb(53, 53, 53);
+        }
+
+        .kotak {
+            background-color: #a9a9a9;
+            min-height: 260vh;
+        }
+
+        section {
+            scroll-margin-top: 90px;
+        }
+
+        #beranda {
+            margin-top: 250px;
+            background-image: url(https://wallpaperaccess.com/full/3845329.jpg);
+            background-size: cover;
+            height: 500px;
+        }
+
+        .name {
+            color: white;
+            text-align: center;
+            padding-top: 100px;
+            font-size: 25px;
+            text-shadow: #b9b9b9 2px 2px 4px;
+        }
+
+        .about-tentang {
+            width: 55%;
+            background-color: rgb(160, 153, 149);
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            line-height: 1.9;
+            margin: 0 auto;
+            border: 1px;
+            font-size: 16px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        #tentang,
+        #produk,
+        #kontak {
+            text-align: center;
+            color: rgb(52, 52, 52);
+            text-shadow: #cbcbcb 2px 2px 4px;
+            padding: 70px 50px;
+        }
+
+        #tentang h2,
+        #produk h2,
+        #kontak h2 {
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+
+        #tentang p {
+            font-size: 18px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #fafafa;
+            border-radius: 15px;
+            box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            width: 240px;
+            height: 310px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            font-size: 17px;
+            margin-top: 10px;
+            color: #333;
+        }
+
+        .card p {
+            color: #444;
+            font-size: 14px;
+            margin: 5px 0 10px;
+        }
+
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .btn {
+            padding: 7px 14px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            color: #fff;
+        }
+
+        .detail {
+            background-color: #b0b0b0;
+        }
+
+        .beli {
+            background-color: #767676;
+        }
+
+        .btn:hover {
+            opacity: 0.85;
+        }
+
+        .kontak {
+            margin: 50px auto;
+            width: 80%;
+            background-color: white;
+            padding: 20px;
+            border: #b1b1b1 1px solid;
+            border-radius: 8px;
+        }
+
+        input,
+        textarea {
+            width: 98%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: #272727 1px solid;
+            background-color: #5d5b5b;
+            border-radius: 10px;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: white;
+        }
+
+
+        button {
+            background-color: #767676;
+            border: #383838 1px solid;
+            color: white;
+            padding: 12px;
+            border-radius: 40px;
+            width: 200px;
+            display: block;
+            margin: auto;
+        }
+
+        button:hover {
+            background-color: #9c9a9a;
+            color: #cacaca;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <img src="https://th.bing.com/th/id/OIP.Y2X0AARb4664MXkPGQPORQHaHa?o=7&cb=ucfimg2rm=3&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+            width="60px" height="60px" alt="icongitar">
+        <h2>GUITAR <span>Loka</span></h2>
+        <ul>
+            <li><a href="#beranda">Home</a></li>
+            <li><a href="#tentang">About</a></li>
+            <li><a href="#produk">Product</a></li>
+            <li><a href="#kontak">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="kotak">
+
+        <section id="beranda">
+            <div class="name">
+                <h2> selamat datang</h2>
+                <p>"Rasakan Nada, Petik Jiwa."</p>
+            </div>
+        </section>
+
+        <section id="tentang">
+            <h2>About GitarLoka</h2>
+            <p class="about-tentang">Selamat datang di GitarLoka, tempat di mana suara elektrik bertemu dengan gaya
+                modern.
+                Kami hadir untuk para musisi, kreator, dan penikmat nada yang ingin menemukan gitar dengan karakter kuat
+                dan kualitas terbaik.<br><br>
+                Di GitarLoka, kamu bisa menjelajahi berbagai pilihan gitar elektrik, aksesoris, dan perlengkapan
+                pendukung yang dirancang untuk menginspirasi setiap permainanmu.<br>
+                Kami percaya bahwa setiap petikan bukan sekadar nada — tapi ekspresi diri.<br><br>
+                Dengan layanan berbasis website yang cepat, aman, dan mudah digunakan, GitarLoka siap menjadi partner
+                musikmu di era digital.<br>
+                Temukan nada khasmu, dan biarkan dunia mendengarnya.</p>
+        </section>
+
+        <section id="produk">
+            <h2>Product GitarLoka</h2>
+
+            <div class="container">
+
+                <div class="card">
+                    <img src="https://mg.co.id/wp-content/uploads/2020/03/cort-classic-tc-bim.jpg"
+                        alt="CORT CLASSIC TC-BIM Electric Guitar">
+                    <h3>CORT CLASSIC TC-BIM Electric Guitar</h3>
+                    <p>Cort Classic TC Series adalah gitar elektrik dengan gaya telecaster yang memiliki fitur-fitur modern dan kualitas tinggi.</p>
+                    <div class="btn-container">
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://mg.co.id/wp-content/uploads/2020/03/cort-cr100-bk.jpg"
+                        alt="CORT CR100 BK Electric Guitar">
+                    <h3>CORT CR100 BK Electric Guitar</h3>
+                    <p>Classic Rock Series menghadirkan tampilan, nuansa, dan performa instrumen vintage yang banyak dicari dari Era Keemasan gitar listrik.</p>
+                    <div class="btn-container">
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://mg.co.id/wp-content/uploads/2020/03/cort-classic-tc-sbn.jpg"
+                        alt="CORT CLASSIC TC-SBN Electric Guitar">
+                    <h3>CORT CLASSIC TC-SBN Electric Guitar</h3>
+                    <p>Cort Classic TC Series adalah gitar elektrik dengan gaya telecaster yang memiliki fitur-fitur modern dan kualitas tinggi.</p>
+                    <div class="btn-container">
+                    
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://mg.co.id/wp-content/uploads/2020/03/cort-kx100-io.jpg"
+                        alt="CORT KX100-IO Electric Guitar">
+                    <h3>CORT KX100-IO Electric Guitar</h3>
+                    <p>KX100 yang baru adalah model entry-level dari Seri KX yang populer, memperluas lini produk untuk menawarkan keunggulan KX. </p>
+                    <div class="btn-container">
+                    
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="kontak">
+            <h2>Contact GitarLoka</h2>
+            <form id="formkontak" action="#" method="post" enctype="multipart/form-data">
+            <form class="kontak">
+                <p>No. Telp : +62882231520849</p>
+                <p>Email : GitarLoka.Official@gmail.com</p><br>
+                <label for="nama"></label>
+                <input type="text" id="nama" name="nama" placeholder="Tuliskan nama"><br>
+                <label for="email"></label>
+                <input type="email" id="email" name="email" placeholder="Tuliskan  email"><br>
+                <textarea name="keluhan" rows="3" placeholder="Keluhan atau masukan"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+ <script>
+    const form = document.getElementById("formkontak");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const nama = document.getElementById("nama").value;
+
+      alert("Terima kasih, " + nama + "! Ulasan Anda telah berhasil dikirim");
+
+      form.reset();
+    });
+  </script>
+  </form>
+  </div>
+</script>
+</body>
+</html>
